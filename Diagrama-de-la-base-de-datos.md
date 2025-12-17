@@ -1,2 +1,2 @@
 
-<img width="1024" height="1536" alt="diagrama" src="https://github.com/user-attachments/assets/42502920-b49f-4257-a0ec-5360f2bf0263" />
+<img width="1024" height="1536" alt="Diagrama" src="https://github.com/user-attachments/assets/09057d73-6480-48a2-a1dd-257fb509639b" />
