@@ -1,0 +1,1 @@
+[Informe Tecnico](https://docs.google.com/document/d/1YNe9Xj8jYRAffAoa5Kq4FOFXEJUphb7XUptj9S--X9U/edit?usp=sharing)
